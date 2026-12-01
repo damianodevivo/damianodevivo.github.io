@@ -1,3 +1,5 @@
+# FEDORA KDE Plasma Desktop POST-INSTALL by @damianodevivo
+
 # 1. Aggiornare il sistema e riavviare
 
 `sudo dnf upgrade --refresh`
