@@ -2,86 +2,72 @@
 <html lang="it">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pagina Iniziale sito web GitHub Pages</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            line-height: 1.6;
-            margin: 0;
-            padding: 0;
-            background-color: #f4f4f9;
-            color: #333;
-        }
-        header {
-            background: #35424a;
-            color: #ffffff;
-            padding: 20px 0;
-            text-align: center;
-            border-bottom: #e8491d 3px solid;
-        }
-        .container {
-            width: 80%;
-            margin: auto;
-            overflow: hidden;
-            padding: 20px;
-        }
-        main {
-            background: #ffffff;
-            padding: 20px;
-            margin-top: 20px;
-            border-radius: 5px;
-            box-shadow: 0 0 10px rgba(0,0,0,0.1);
-        }
-        footer {
-            background: #35424a;
-            color: #ffffff;
-            text-align: center;
-            padding: 15px;
-            margin-top: 40px;
-            font-size: 0.9em;
-        }
-        .btn {
-            display: inline-block;
-            background: #e8491d;
-            color: #fff;
-            padding: 10px 20px;
-            text-decoration: none;
-            border-radius: 5px;
-            margin-top: 15px;
-        }
-        .btn:hover {
-            background: #ffffff;
-            color: #e8491d;
-            border: 1px solid #e8491d;
-        }
-    </style>
 </head>
 <body>
 
     <header>
-        <h1>Benvenuto sul mio Sito Web</h1>
-        <p>Un modello generico di pagina index.html</p>
+        <h1>Pagina Iniziale sito web di Damiano De Vivo - @damianodevivo on GitHub</h1>
+        <nav>
+            <ul>
+                <li><a href="#sezione1">Vai alla Sezione 1</a></li>
+                <!-- <li><a href="#sezione2">Vai alla Sezione 2</a></li> -->
+                <li><a href="#sezione2">Vai alla Sezione 2</a></li>
+                <li><a href="https://github.com/damianodevivo" target="_blank">GitHub profile</a></li>
+            </ul>
+        </nav>
     </header>
 
-    <div class="container">
-        <main>
-            <h2>Sezione Principale</h2>
-            <p>Questo è un file HTML di base strutturato con tag semantici moderni e un foglio di stile CSS interno. Puoi utilizzare questa struttura come punto di partenza per sviluppare la tua homepage o il tuo prototipo.</p>
-            
-            <h3>Cosa include questo modello:</h3>
-            <ul>
-                <li>Struttura HTML5 pulita</li>
-                <li>Design responsive per dispositivi mobili</li>
-                <li>Stile CSS integrato di base</li>
-            </ul>
+    <hr>
 
-            <a href="#" class="btn">Scopri di più</a>
-        </main>
-    </div>
+    <main>
+        <section id="sezione1">
+            <h2>Sezione 1: Linux dotfiles</h2>
+            <p><strong>WIP!</strong> Qui ci sono i miei personalissimi dotfiles per Linux. <strong>WORK IN PROGRESS</strong>!!!</p>
+            <p>Dotfiles per <strong><em>Debian 13 con GNOME</em></strong> e per <strong><em>Fedora 45 KDE Plasma Desktop</em></strong>: <a href="https://github.com/damianodevivo/damianodevivo.github.io" target="_blank">GitHub repository</a>.</p>
+            <p>Comando per clonare il repo:</p>
+            <blockquote>
+              <p>git clone https://github.com/damianodevivo/damianodevivo.github.io.git</p>
+            </blockquote>
+            <p>Collegamento diretto a file istruzioni README.md</p>
+            <blockquote>
+              <a href="README.md" target="_blank">CLICCA QUI!!!</a>
+              <blockquote>
+              	<p>--- oppure ---</p>
+              </blockquote>
+              <p>wget https://raw.githubusercontent.com/damianodevivo/damianodevivo.github.io/refs/heads/main/README.md</p>
+            </blockquote>
+        </section>
+
+<!--        <section id="sezione2">
+            <h2>Sezione 2: Collegamento diretto a file README.md</h2>
+            <p>Un elenco puntato con diversi tipi di link:</p>
+            <ul>
+                <li><a href="https://www.wikipedia.org" target="_blank">Visita Wikipedia</a></li>
+                <li><a href="mailto:info@esempio.com">Invia una email</a></li>
+                <li><a href="tel:+390123456789">Chiama il numero di telefono</a></li>
+                <li><a href="documento.pdf" download>Scarica il file PDF</a></li>
+            </ul>
+        </section>
+-->
+
+        <section id="sezione2">
+            <h2>Sezione 2: Contatti</h2>
+            <p>Un elenco puntato con i miei principali contatti:</p>
+            <ul>
+                <li><a href="https://damiano.im" target="_blank">My personal real website</a></li>
+                <li><a href="https://github.com/damianodevivo" target="_blank">GitHub profile</a></li>
+                <li><a href="https://www.instagram.com/damiano_devivo" target="_blank">Instagram profile</a></li>
+                <li><a href="mailto:damy_devivo@outlook.it" target="_blank">Inviami una email</a></li>
+            </ul>
+        </section>
+    </main>
+
+    <hr>
 
     <footer>
-        <p>&copy; 2026 - Tutti i diritti riservati.</p>
+    	<p>&copy; 2026 - Tutti i diritti riservati.</p>
+        <p>Testo del piè di pagina - <a href="#">Torna all'inizio</a></p>
     </footer>
 
 </body>
