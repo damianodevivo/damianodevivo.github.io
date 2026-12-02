@@ -42,3 +42,20 @@ fc-cache -fv
 
 Configurare tide a piacimento
 
+# 5. Configurare git
+
+## Dati personali e di sistema
+`git config --global user.name "<Nome> <Cognome>"`
+
+`git config --global user.email "<email>"`
+
+`git config --global core.editor <comando>`
+
+`git config --global init.defaultBranch <nome>`
+
+## Collegare git a GitHub tramite chiave SSH
+`ssh-keygen -t ed25519`
+
+`cat ~/.ssh/id_ed25519.pub`
+
+https://github.com/settings/ssh/new
