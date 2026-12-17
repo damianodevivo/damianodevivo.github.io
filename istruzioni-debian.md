@@ -59,3 +59,11 @@ Configurare tide a piacimento
 `cat ~/.ssh/id_ed25519.pub`
 
 https://github.com/settings/ssh/new
+
+# X. Installare tutti i pacchetti e programmi che ti servono
+`sudo apt install fastfetch micro htop sl vlc 7zip zip unrar rar \
+okular cmus rsync gsmartcontrol gparted dos2unix `
+
+# X. Rimuovere firefox-esr e evolution
+`sudo apt remove firefox-esr evolution`
+/// DA FINIRE
